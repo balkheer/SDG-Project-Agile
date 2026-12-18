@@ -5,7 +5,7 @@ SDG:   SDG 11: Sustainable Cities and Communities.
 
 Team Members:
 
-1- Lader - Ba Tis Balkhair 0388547  Scrum Master
+1- Leader - Ba Tis Balkhair 0388547  Scrum Master
 
 2-  Bataher Abdulrahman Omar Ashoor 0388251 Testing
 
